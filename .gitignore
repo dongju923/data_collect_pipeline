@@ -1,0 +1,42 @@
+# 데이터, 라벨, 결과, 모델 파일은 올리지 않는다.
+# (원문에 성인·개인정보 문서가 섞여 있고, 라벨은 Claude 생성이라 공개 범위가 정해지지 않았다)
+cleaning/data/
+cleaning/outputs/
+cleaning/cache/
+quality_classifier/data/
+quality_classifier/outputs/
+quality_classifier/labels/
+quality_classifier/samples/
+quality_classifier/label_work/
+quality_classifier/managed_work/
+quality_classifier/batch_work/
+results/
+out/
+
+*.parquet
+*.jsonl
+*.bin
+*.pt
+*.safetensors
+*.npz
+*.npy
+*.zip
+*.gz
+*.log
+
+__pycache__/
+*.pyc
+.vscode/
+.env
+
+# 임시 파일
+quality_classifier/_inspect_tmp.py
+quality_classifier/nocheck
+quality_classifier/null
+
+# 개발용 파일 (저장소에는 파이프라인 실행에 필요한 파일만 둔다)
+docs/
+cleaning/README.md
+cleaning/experiments/
+cleaning/scripts/
+quality_classifier/*
